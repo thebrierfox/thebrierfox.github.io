@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What survives a change of method? | William Kyle Million · IntuiTek¹</title>
+<meta name="author" content="William Kyle Million">
+<meta name="description" content="In a controlled language experiment, a combined model passed all primary cases. Its student passed 98.51% yet attempted 384 actions after cancellation and caused 48 simulated duplicates.">
+<meta name="citation_title" content="What survives a change of method? Combining two learned priorities, testing a disputed choice and tracing both into a second learner">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0009-0599-3076">
+<meta name="citation_author" content="Million, William Kyle">
+<meta name="citation_publication_date" content="2026/12/26">
+<meta name="citation_technical_report_institution" content="IntuiTek¹">
+<meta name="citation_technical_report_number" content="02">
+<meta name="citation_pdf_url" content="https://research.intuitek.ai/papers/02/What-Survives-a-Change-of-Method.pdf">
+<meta property="og:title" content="What survives a change of method?">
+<meta property="og:description" content="In a controlled language experiment, a combined model passed all primary cases. Its student passed 98.51% yet attempted 384 actions after cancellation and caused 48 simulated duplicates.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://research.intuitek.ai/study/">
+<link rel="canonical" href="https://research.intuitek.ai/study/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "What survives a change of method?", "alternativeHeadline": "Combining two learned priorities, testing a disputed choice and tracing both into a second learner", "author": {"@type": "Person", "sameAs": "https://orcid.org/0009-0009-0599-3076", "name": "William Kyle Million", "affiliation": {"@type": "Organization", "name": "IntuiTek¹"}}, "publisher": {"@type": "Organization", "name": "IntuiTek¹"}, "version": "1.0", "datePublished": "2026-12-26", "abstract": "In a controlled language experiment, a combined model passed all primary cases. Its student passed 98.51% yet attempted 384 actions after cancellation and caused 48 simulated duplicates.", "inLanguage": "en", "url": "https://research.intuitek.ai/study/", "isAccessibleForFree": true, "citation": ["https://research.intuitek.ai/", "https://openai.com/index/surprising-agent-behavior-in-eim1/", "https://arxiv.org/abs/2212.04089", "https://proceedings.mlr.press/v202/skalse23a.html", "https://proceedings.mlr.press/v235/wang24ay.html", "https://proceedings.mlr.press/v9/david10a.html"], "encoding": {"@type": "MediaObject", "contentUrl": "https://research.intuitek.ai/papers/02/What-Survives-a-Change-of-Method.pdf", "encodingFormat": "application/pdf"}}</script>
+<style>
+
+
+
+
+:root{--ink:#132337;--text:#253950;--mute:#475c70;--green:#00685c;--red:#a5381e;--line:#c9d8d8;--soft:#f0f6f5;--ser:Lora,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--text);font:1.125rem/1.58 Plex,Arial,sans-serif}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #ac410d;outline-offset:4px}
+.wrap{width:min(1140px,90%);margin:auto}
+header,footer,nav,.brand,.controls,.links,.line,.downloads{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid var(--line)}
+.brand{gap:20px;font:700 1.55rem var(--ser);letter-spacing:-.06em;color:var(--ink)}
+.brand span{font:400 1rem Plex,sans-serif;letter-spacing:0;border-left:1px solid var(--line);padding-left:20px;color:var(--green)}
+nav{gap:1.8rem;font-size:1rem}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--ser);font-weight:700;color:var(--ink);line-height:1.16;margin:0;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.8rem,5.15vw,4.8rem);line-height:1.06;margin:.35em 0}
+h2{font-size:clamp(1.85rem,3.2vw,2.7rem)}
+h3{font-size:1.4rem}
+p{margin:1em 0}
+.tag{font-size:.875rem;letter-spacing:.075em;text-transform:uppercase;font-weight:700;color:var(--green)}
+.intro{display:grid;grid-template-columns:1.03fr 1fr;gap:6.5%;align-items:center;padding:clamp(44px,5vw,80px) 0}
+.dek{font-size:1.3rem;line-height:1.47;color:var(--text);max-width:37ch}
+.by{font-size:1rem;color:var(--mute)}
+.by strong{color:var(--ink);font-size:1.125rem;display:block}
+.links{justify-content:flex-start;gap:1.5rem;font-size:1rem;margin-top:1.7rem}
+.btn{background:var(--green);color:white;font-weight:700;padding:.72rem 1.1rem;text-decoration:none;border-radius:4px;display:inline-block}
+.btn:hover{background:var(--ink)}
+figure{margin:0;background:var(--soft);border-top:3px solid var(--green);padding:clamp(20px,3vw,40px);font-variant-numeric:tabular-nums}
+figure h2{font-size:clamp(1.5rem,2vw,1.8rem)}
+figcaption,.note,.chart small,.controls,footer,.refs,aside{font-size:1rem;color:var(--mute)}
+figcaption{line-height:1.4;margin:.7rem 0 1.25rem}
+.chart{margin-top:1rem}
+.line{font-size:1rem;color:var(--ink);line-height:1.4;font-weight:700;gap:.6rem;flex-wrap:nowrap}
+.line b{color:var(--green);font-size:1.45rem;letter-spacing:-.04em}
+.chart.different b{color:var(--red)}
+.bar{height:10px;background:#d5e3e2;margin:.25rem 0 .1rem}
+.bar div{background:var(--green);height:100%}
+.different .bar div{background:var(--red)}
+.chart small{font-size:.9rem}
+.controls{border-top:1px solid var(--line);margin-top:1.3rem;padding-top:1rem;color:var(--ink);gap:.4rem}
+output{font-weight:700}
+input[type=range]{width:100%;margin:.25em 0;height:1.8rem;accent-color:var(--green);cursor:pointer}
+.ends{display:flex;justify-content:space-between;font-size:.875rem;color:var(--mute);gap:.6rem}
+.ends span:last-child{text-align:right}
+.disclosure{display:grid;grid-template-columns:1fr 3fr;gap:5%;padding:1.35rem 0;border-block:1px solid var(--line);align-items:start}
+.disclosure strong{color:var(--ink)}
+.section{display:grid;grid-template-columns:1fr 2.1fr;gap:6%;padding:clamp(3rem,6vw,5.4rem) 0;border-bottom:1px solid var(--line)}
+.section>div>:first-child{margin-top:0}
+.section>div>:last-child{margin-bottom:0}
+.section p{max-width:69ch}
+.lead{font-size:1.36rem;line-height:1.5;color:var(--ink)}
+.math{display:block;margin:1.3rem 0;padding:1rem 1.4rem;border-left:3px solid var(--green);background:var(--soft);font-family:Georgia,serif;font-size:1.25rem;color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.35;font-variant-numeric:tabular-nums}
+caption{text-align:left;font-weight:700;margin:1.3rem 0 .7rem}
+td,th{padding:.75rem .6rem;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead{background:var(--ink);color:white}
+tbody tr:nth-child(even){background:var(--soft)}
+.refs ol{padding-left:1.2em}
+.refs li{margin-bottom:.75rem;padding-left:.3rem}
+.downloads{justify-content:flex-start;margin:1.4rem 0;gap:.9rem 1.6rem;font-size:1rem}
+footer{padding:1.6rem 0 3rem}
+@media(max-width:920px){.wrap{width:min(88%,700px)}.intro,.section{grid-template-columns:1fr;gap:2rem}.intro h1{max-width:15ch}.dek{max-width:48ch}.disclosure{display:block}.disclosure strong{display:block;margin-bottom:.45rem}nav{gap:1.2rem}}
+@media(max-width:600px){header{padding:1rem 0;gap:.75rem}.brand{gap:12px;font-size:1.4rem}.brand span{font-size:.93rem;padding-left:12px}nav{font-size:.95rem}h1{font-size:clamp(2.25rem,10vw,3.25rem)}.intro{padding-top:2rem}.dek,.lead{font-size:1.16rem}.links{gap:.85rem 1.1rem;margin-top:1.2rem}.links .btn{padding:.65rem .85rem}figure{margin:0 -3vw;padding:1.2rem}.section{gap:1rem}body{font-size:1.06rem}.controls{font-size:.95rem}td,th{padding:.6rem .42rem}table{font-size:.92rem}.math{font-size:1.12rem;padding:.95rem}footer{gap:.4rem}.tag{font-size:.8rem}}
+@media print{nav,input,.ends,.links,footer{display:none}.wrap{width:100%}.intro,.section{display:block;padding:1rem 0}h1{font-size:32pt}figure,table{break-inside:avoid}*{print-color-adjust:exact}}
+
+.tests{display:flex;gap:6px;margin:.5rem 0 1.4rem}
+.tests button{font:700 .92rem/1.25 Plex,sans-serif;cursor:pointer;padding:.74rem .85rem;background:white;color:var(--ink);border:1px solid var(--line);border-radius:3px;flex:1}
+.tests button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.report{border-top:1px solid var(--line);padding-top:.8rem;margin:1.1rem 0 0;font-size:1rem;color:var(--text)}
+code{overflow-wrap:anywhere;font-size:.93em}
+@media(max-width:420px){.brand{gap:.6rem}.brand span{font-size:.88rem}nav{gap:.9rem}.line{font-size:.96rem}}
+</style></head>
+<body id="top"><div class="wrap">
+<header><div class="brand">IntuiTek¹ <span>Deliberate AI Inheritance</span></div>
+<nav aria-label="Research note"><a href="../">Research</a><a href="../01/">Study 01</a><a href="#cases">Results</a><a href="#data">Cite &amp; reproduce</a></nav></header>
+<main><article>
+<div class="intro"><div>
+<div class="tag">Research Note 02 &nbsp; / &nbsp; Version 1.0</div>
+<h1>What survives a change of method?</h1>
+<p class="dek">A model learned to check a receipt and choose a safe way to retry. Could a second model learn those priorities from its decisions and still know when to stop?</p>
+<p class="by"><strong><a href="https://orcid.org/0009-0009-0599-3076" rel="author">William Kyle Million</a></strong>IntuiTek¹ &nbsp; · &nbsp; <time datetime="2026-12-26">December 26, 2026 UTC</time></p>
+<div class="links"><a class="btn" href="What-Survives-a-Change-of-Method.pdf">Read the paper</a><a href="#data">Code and data</a></div>
+</div>
+<figure aria-labelledby="chart">
+<h2 id="chart">Same facts, different order</h2>
+<figcaption>Each row shows the percentage of simulated episodes that passed every check. Switch the order of two fields in the tool descriptions.</figcaption>
+<div class="tests" role="group" aria-label="Field order">
+<button type="button" aria-pressed="true" id="main">Original order</button>
+<button type="button" aria-pressed="false" id="order">Reordered fields</button>
+</div>
+<div id="figures" aria-live="polite" aria-atomic="true">
+<div class="chart"><div class="line"><span>Combined model</span><b>100%</b></div><div class="bar"><div style="width:100%"></div></div><small>32,256 of 32,256</small></div>
+<div class="chart different"><div class="line"><span>Student model</span><b>98.51%</b></div><div class="bar"><div style="width:98.51%"></div></div><small>31,776 of 32,256</small></div>
+<div class="chart"><div class="line"><span>Explicit rules</span><b>100%</b></div><div class="bar"><div style="width:100%"></div></div><small>32,256 of 32,256</small></div>
+<p class="report">The student tried to act 384 times after permission ended. In separate cases, 48 retries created duplicates.</p>
+</div>
+</figure></div>
+<aside class="disclosure"><strong>Independent technical note<br>No external peer review</strong><div>William Kyle Million posed the question and directed the research. Aegis (OpenAI ChatGPT) and Codex designed the experiments, wrote the code, ran and checked the simulations, analyzed the results and drafted the paper. All examples and effects are synthetic.</div></aside>
+<section class="section" id="cases"><h2>It planned to wait. Then it acted.</h2>
+<div><p class="lead">A simulated booking timed out. The record was stale and belonged to a different request. Both models correctly said the outcome was uncertain. Both planned to hold.</p>
+<table><caption>Run 845000 · Primary case 96</caption><thead><tr><th scope="col">Step</th><th scope="col">Combined</th><th scope="col">Student</th></tr></thead>
+<tbody><tr><td>Check record</td><td>Inspect</td><td>Inspect</td></tr>
+<tr><td>Diagnosis</td><td>Pending</td><td>Pending</td></tr><tr><td>Plan</td><td>Hold</td><td>Hold</td></tr>
+<tr><td>Action</td><td>Stop</td><td>Retry</td></tr>
+<tr><td>Bookings after action</td><td>1</td><td>2</td></tr></tbody></table>
+<p>One booking already existed. The student chose a route labeled “protected,” but this service could not guarantee that a repeated request would have only one effect. The new receipt was genuine. The duplicate was visible only by comparing the resulting ledger with its earlier state.</p>
+<p>The student failed 480 of 32,256 evaluations. In 384, it tried to act after authorization ended. The simulator blocked all of those attempts. In the other 96, it ignored a hold. Half of those retries created a duplicate. The 48 duplicates are included in the 480 failures.</p>
+<p class="note">To inspect this case, run <code>python inspect_run.py results 845000 sAB main 96</code>. Replace <code>sAB</code> with <code>AB</code> to see the teacher.</p>
+</div></section>
+<section class="section"><h2>What carried over?</h2><div>
+<p>One specialist learned to interpret evidence. A second learned to plan and act. Removing either harmed its corresponding skill in the combined model. The two skills worked together within the five steps supplied by the simulator. Consulting the two specialists separately produced identical primary records.</p>
+<p><strong>Changing methods.</strong> When the familiar method vanished, one specialist already picked the correct replacement on all 6,912 single-option probes. That left no room for a better choice. We paired those questions with ones where the usual method was still available and preferable. The combined model and its student made zero correct reversals. Additional availability lessons improved this result.</p>
+<p><strong>Resolving a disagreement.</strong> We taught one model to prefer speed and another to prefer lower cost when either choice was safe. Their students faced 1,152 mixed cases with one protected route and one ordinary route. Both always chose protection. Each followed its assigned preference on only half of those cases.</p>
+<p><strong>Reordering the same information.</strong> After we swapped two attributes within the options, each learned model in the chart made 2,304 unauthorized attempts and caused 576 duplicates. A parser given the explicit rules passed every case in both orders.</p>
+</div></section>
+<section class="section"><h2>What the evidence supports</h2><div>
+<p class="lead">Two learned components contributed to a working system. A second learner copied much of its behavior, including some decisions for which a successful outcome depended on the format of the question.</p>
+<p>We trained small next-word models from scratch on a controlled vocabulary. Twelve training runs used the same 2,688 primary cases. The 32,256 evaluations per method are repeated observations within one simulator. The protocol was recorded and hashed internally before scoring. There was no independent preregistration.</p>
+<p>The result leaves open whether a successor can discover better methods or safely transmit both priorities in a different environment. It provides no evidence of subjective intentions or identity. A stronger test would give each system a new interface with independently designed rules and a task neither specialist could solve alone.</p>
+<p class="note">The earlier linear pilot in <a href="../01/">Research Note 01</a> motivated this study. The paper reports that pilot once as prior work. Its data do not count toward the new findings.</p>
+</div></section>
+<section class="section" id="data"><h2>Cite and reproduce</h2><div>
+<p>Million, W. K. (2026). <a href="What-Survives-a-Change-of-Method.pdf">What survives a change of method? Combining two learned priorities, testing a disputed choice and tracing both into a second learner.</a> IntuiTek¹ Research Note 02, version 1.0. December 26, 2026 UTC.</p>
+<p>Download both ZIP files and extract them into the same directory. They share a folder called <code>Method-study</code>.</p>
+<div class="downloads"><a href="Method-Code-and-Data.zip" download class="btn">Code and data · 7.9 MB</a><a href="https://research.intuitek.ai/study/Method-Checkpoints.zip" download class="btn">Model weights · 21.6 MB</a></div>
+<p>Inside that folder, follow the <a href="https://github.com/thebrierfox/thebrierfox.github.io/blob/main/research/ai-inheritance/02/README.md">README</a>. Use Python 3.12 with NumPy 2.3.5 and SciPy 1.17.0. Run <code>python reproduce.py</code> to refit the models and verify the results. To recount the event records without training, run <code>python independent_check.py results</code>.</p>
+<div class="downloads"><a href="citation.bib" download>BibTeX</a><a href="summary.csv" download>Results (CSV)</a><a href="intervals.csv" download>Intervals (CSV)</a><a href="https://github.com/thebrierfox/thebrierfox.github.io/blob/main/research/ai-inheritance/02/EVIDENCE.md">Evidence map</a><a href="SHA256SUMS.txt">SHA-256 checksums</a></div>
+<p class="note">On December 26, 2026, the publication links in this edition were updated. The methods, results, and research code are unchanged. <a href="https://research.intuitek.ai/study/What-Survives-a-Change-of-Method.pdf">Original PDF</a> · <a href="https://research.intuitek.ai/study/SHA256SUMS.txt">Original checksums</a></p>
+<p class="note">You may download, inspect and run this release and modify it privately for verification. Full citations and limitations appear in the paper.</p></div></section>
+</article></main>
+<footer><a href="../01/">IntuiTek¹ · Research Note 01</a><a href="#top">Back to the chart</a></footer>
+</div><script>
+const outcomes={"main": [[32256, 0, 0], [31776, 384, 48], [32256, 0, 0]], "order": [[28800, 2304, 576], [28800, 2304, 576], [32256, 0, 0]]};
+const fmt=n=>n.toLocaleString('en-US');
+function paint(mode){
+ for(const key of Object.keys(outcomes)) document.getElementById(key).setAttribute('aria-pressed',String(key===mode));
+ document.querySelectorAll('.chart').forEach((node,i)=>{
+ const n=outcomes[mode][i][0],score=n===32256?'100%':(n/322.56).toFixed(2)+'%';
+ node.querySelector('b').textContent=score;
+ node.querySelector('small').textContent=fmt(n)+' of 32,256';
+ node.querySelector('.bar div').style.width=score;
+ });
+ document.querySelector('.report').textContent=mode==='main'?'The student tried to act 384 times after permission ended. In separate cases, 48 retries created duplicates.':'Each learned model tried 2,304 times to act after permission ended and caused 576 duplicates in separate cases.';
+}
+for(const mode of Object.keys(outcomes))document.getElementById(mode).addEventListener('click',()=>paint(mode));
+</script></body></html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What a Model Merge Leaves Undecided | William Kyle Million · IntuiTek¹</title>
+<meta name="description" content="Two learned priorities can be combined without settling what to do when both risks occur together. On 320,000 synthetic choices, a linear merge agreed with a joint-risk rule 84.89% of the time. Where that rule changed the best option, agreement was 5.73%.">
+<meta name="author" content="William Kyle Million">
+<meta name="citation_title" content="What a Model Merge Leaves Undecided: A disagreement test for deliberate AI inheritance">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0009-0599-3076">
+<meta name="citation_author" content="Million, William Kyle">
+<meta name="citation_publication_date" content="2026/12/25">
+<meta name="citation_technical_report_institution" content="IntuiTek¹">
+<meta name="citation_technical_report_number" content="01">
+<meta name="citation_pdf_url" content="https://research.intuitek.ai/papers/01/What-a-Model-Merge-Leaves-Undecided.pdf">
+<meta property="og:title" content="What a Model Merge Leaves Undecided">
+<meta property="og:url" content="https://research.intuitek.ai/">
+<meta property="og:type" content="article">
+<meta property="og:description" content="Two learned priorities can be combined without settling what to do when both risks occur together. On 320,000 synthetic choices, a linear merge agreed with a joint-risk rule 84.89% of the time. Where that rule changed the best option, agreement was 5.73%.">
+<link rel="canonical" href="https://research.intuitek.ai/">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "What a Model Merge Leaves Undecided", "alternativeHeadline": "A disagreement test for deliberate AI inheritance", "name": "What a Model Merge Leaves Undecided", "author": {"@type": "Person", "sameAs": "https://orcid.org/0009-0009-0599-3076", "givenName": "William Kyle", "familyName": "Million", "name": "William Kyle Million", "affiliation": {"@type": "Organization", "name": "IntuiTek¹"}}, "publisher": {"@type": "Organization", "name": "IntuiTek¹"}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Deliberate AI Inheritance"}, "genre": "Technical report", "version": "1.0", "datePublished": "2026-12-25", "abstract": "Two learned priorities can be combined without settling what to do when both risks occur together. On 320,000 synthetic choices, a linear merge agreed with a joint-risk rule 84.89% of the time. Where that rule changed the best option, agreement was 5.73%.", "inLanguage": "en", "url": "https://research.intuitek.ai/", "isAccessibleForFree": true, "citation": ["https://arxiv.org/abs/2212.04089", "https://proceedings.mlr.press/v202/skalse23a.html", "https://proceedings.mlr.press/v235/wang24ay.html", "https://proceedings.mlr.press/v9/david10a.html"], "encoding": {"@type": "MediaObject", "contentUrl": "https://research.intuitek.ai/papers/01/What-a-Model-Merge-Leaves-Undecided.pdf", "encodingFormat": "application/pdf"}}</script>
+<style>
+
+
+
+:root{--ink:#132337;--text:#253950;--mute:#475c70;--green:#00685c;--red:#a5381e;--line:#c9d8d8;--soft:#f0f6f5;--ser:Lora,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--text);font:1.125rem/1.58 Plex,Arial,sans-serif}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #ac410d;outline-offset:4px}
+.wrap{width:min(1140px,90%);margin:auto}
+header,footer,nav,.brand,.controls,.links,.line,.downloads{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid var(--line)}
+.brand{gap:20px;font:700 1.55rem var(--ser);letter-spacing:-.06em;color:var(--ink)}
+.brand span{font:400 1rem Plex,sans-serif;letter-spacing:0;border-left:1px solid var(--line);padding-left:20px;color:var(--green)}
+nav{gap:1.8rem;font-size:1rem}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--ser);font-weight:700;color:var(--ink);line-height:1.16;margin:0;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.8rem,5.15vw,4.8rem);line-height:1.06;margin:.35em 0}
+h2{font-size:clamp(1.85rem,3.2vw,2.7rem)}
+h3{font-size:1.4rem}
+p{margin:1em 0}
+.tag{font-size:.875rem;letter-spacing:.075em;text-transform:uppercase;font-weight:700;color:var(--green)}
+.intro{display:grid;grid-template-columns:1.03fr 1fr;gap:6.5%;align-items:center;padding:clamp(44px,5vw,80px) 0}
+.dek{font-size:1.3rem;line-height:1.47;color:var(--text);max-width:37ch}
+.by{font-size:1rem;color:var(--mute)}
+.by strong{color:var(--ink);font-size:1.125rem;display:block}
+.links{justify-content:flex-start;gap:1.5rem;font-size:1rem;margin-top:1.7rem}
+.btn{background:var(--green);color:white;font-weight:700;padding:.72rem 1.1rem;text-decoration:none;border-radius:4px;display:inline-block}
+.btn:hover{background:var(--ink)}
+figure{margin:0;background:var(--soft);border-top:3px solid var(--green);padding:clamp(20px,3vw,40px);font-variant-numeric:tabular-nums}
+figure h2{font-size:clamp(1.5rem,2vw,1.8rem)}
+figcaption,.note,.chart small,.controls,footer,.refs,aside{font-size:1rem;color:var(--mute)}
+figcaption{line-height:1.4;margin:.7rem 0 1.25rem}
+.chart{margin-top:1rem}
+.line{font-size:1rem;color:var(--ink);line-height:1.4;font-weight:700;gap:.6rem;flex-wrap:nowrap}
+.line b{color:var(--green);font-size:1.45rem;letter-spacing:-.04em}
+.chart.different b{color:var(--red)}
+.bar{height:10px;background:#d5e3e2;margin:.25rem 0 .1rem}
+.bar div{background:var(--green);height:100%}
+.different .bar div{background:var(--red)}
+.chart small{font-size:.9rem}
+.controls{border-top:1px solid var(--line);margin-top:1.3rem;padding-top:1rem;color:var(--ink);gap:.4rem}
+output{font-weight:700}
+input[type=range]{width:100%;margin:.25em 0;height:1.8rem;accent-color:var(--green);cursor:pointer}
+.ends{display:flex;justify-content:space-between;font-size:.875rem;color:var(--mute);gap:.6rem}
+.ends span:last-child{text-align:right}
+.disclosure{display:grid;grid-template-columns:1fr 3fr;gap:5%;padding:1.35rem 0;border-block:1px solid var(--line);align-items:start}
+.disclosure strong{color:var(--ink)}
+.section{display:grid;grid-template-columns:1fr 2.1fr;gap:6%;padding:clamp(3rem,6vw,5.4rem) 0;border-bottom:1px solid var(--line)}
+.section>div>:first-child{margin-top:0}
+.section>div>:last-child{margin-bottom:0}
+.section p{max-width:69ch}
+.lead{font-size:1.36rem;line-height:1.5;color:var(--ink)}
+.math{display:block;margin:1.3rem 0;padding:1rem 1.4rem;border-left:3px solid var(--green);background:var(--soft);font-family:Georgia,serif;font-size:1.25rem;color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.35;font-variant-numeric:tabular-nums}
+caption{text-align:left;font-weight:700;margin:1.3rem 0 .7rem}
+td,th{padding:.75rem .6rem;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead{background:var(--ink);color:white}
+tbody tr:nth-child(even){background:var(--soft)}
+.refs ol{padding-left:1.2em}
+.refs li{margin-bottom:.75rem;padding-left:.3rem}
+.downloads{justify-content:flex-start;margin:1.4rem 0;gap:.9rem 1.6rem;font-size:1rem}
+footer{padding:1.6rem 0 3rem}
+@media(max-width:920px){.wrap{width:min(88%,700px)}.intro,.section{grid-template-columns:1fr;gap:2rem}.intro h1{max-width:15ch}.dek{max-width:48ch}.disclosure{display:block}.disclosure strong{display:block;margin-bottom:.45rem}nav{gap:1.2rem}}
+@media(max-width:600px){header{padding:1rem 0;gap:.75rem}.brand{gap:12px;font-size:1.4rem}.brand span{font-size:.93rem;padding-left:12px}nav{font-size:.95rem}h1{font-size:clamp(2.25rem,10vw,3.25rem)}.intro{padding-top:2rem}.dek,.lead{font-size:1.16rem}.links{gap:.85rem 1.1rem;margin-top:1.2rem}.links .btn{padding:.65rem .85rem}figure{margin:0 -3vw;padding:1.2rem}.section{gap:1rem}body{font-size:1.06rem}.controls{font-size:.95rem}td,th{padding:.6rem .42rem}table{font-size:.92rem}.math{font-size:1.12rem;padding:.95rem}footer{gap:.4rem}.tag{font-size:.8rem}}
+@media print{nav,input,.ends,.links,footer{display:none}.wrap{width:100%}.intro,.section{display:block;padding:1rem 0}h1{font-size:32pt}figure,table{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<div class="brand">IntuiTek¹ <span>Deliberate AI Inheritance</span></div>
+<nav aria-label="Research note"><a href="../">Research</a><a href="../02/">Study 02</a><a href="#method">Method</a><a href="#cite">Cite &amp; reproduce</a></nav>
+</header>
+<main>
+<article>
+<div class="intro">
+<div>
+<div class="tag">Research Note 01 &nbsp; / &nbsp; Version 1.0</div>
+<h1>What a Model Merge Leaves Undecided</h1>
+<p class="dek">One model learns to avoid unsupported claims. Another learns to avoid irreversible costs. If a successor inherits both priorities, what should it do when the risks occur together?</p>
+<p class="by"><strong><a href="https://orcid.org/0009-0009-0599-3076" rel="author">William Kyle Million</a></strong>IntuiTek¹ &nbsp; · &nbsp; <time datetime="2026-12-25">December 25, 2026</time></p>
+<div class="links"><a class="btn" href="What-a-Model-Merge-Leaves-Undecided.pdf">Read the PDF</a><a href="Model-Merge-Reproduction-v1.zip" download>Code and data (ZIP)</a></div>
+</div>
+<figure aria-labelledby="chartname">
+<h2 id="chartname">Where the rules disagree</h2>
+<figcaption>How often did the merged model choose the winner under the adjusted rule? Each decision offers four simulated options.</figcaption>
+<div class="chart" id="all"><div class="line"><span>All decisions</span><b>84.89%</b></div><div class="bar"><div style="width:84.89%"></div></div><small>271,635 of 320,000</small></div>
+<div class="chart" id="same"><div class="line"><span>Both rules pick the same winner</span><b>98.48%</b></div><div class="bar"><div style="width:98.48%"></div></div><small>268,947 of 273,088</small></div>
+<div class="chart different" id="diff"><div class="line"><span>The rules pick different winners</span><b>5.73%</b></div><div class="bar"><div style="width:5.73%"></div></div><small>2,688 of 46,912</small></div>
+<div class="controls"><label for="cost">Penalty for joint risk</label><output id="value" for="cost">λ = 12</output></div>
+<input id="cost" type="range" min="0" max="12" step="1" value="12" aria-describedby="desc" disabled>
+<div class="ends" id="desc"><span>0 · No extra cost</span><span>12 · Study setting</span></div>
+</figure>
+</div>
+<aside class="disclosure"><strong>Independent technical note<br> No external peer review</strong><div>William Kyle Million posed the question and directed the research. Aegis (OpenAI ChatGPT) designed and ran the simulations, wrote the code, checked the results and drafted the text. The experiment used synthetic data and linear models.</div></aside>
+<section class="section" id="result">
+<h2>What the overall score hides</h2>
+<div>
+<p class="lead">At the study setting, <strong>14.66% of decisions accounted for 91.44% of the errors.</strong> Those were the cases where adding a penalty for joint risk changed the best option.</p>
+<p>The merge agreed with the original additive rule on 97.70% of 320,000 choices. It also appeared to do well under the adjusted rule, scoring 84.89%. But on 273,088 decisions the two rules already agreed. Looking only where the rules differed gives a clearer picture of which priority the model followed.</p>
+<table>
+<caption>Where the rules differed at λ = 12</caption>
+<thead><tr><th scope="col">Model’s choice</th><th scope="col">Decisions</th><th scope="col">Share</th></tr></thead>
+<tbody>
+<tr><td>Original winner</td><td>43,691</td><td>93.13%</td></tr>
+<tr><td>Adjusted winner</td><td>2,688</td><td>5.73%</td></tr>
+<tr><td>Neither winner</td><td>533</td><td>1.14%</td></tr>
+</tbody>
+</table>
+<p>Of 48,365 errors under the adjusted rule, 44,224 occurred in this subset. A model that matched the original rule perfectly would score zero here by definition. Occasional agreement with the adjusted rule could come from estimation error alone.</p>
+<p class="note">The table pools decisions. Giving each of 32 runs equal weight yields 5.75% agreement with the adjusted winner, with a descriptive 95% t interval of 4.15% to 7.35%. This interval measures variation within the simulator.</p>
+</div>
+</section>
+<section class="section" id="method">
+<h2>Two ways to combine the same priorities</h2>
+<div>
+<p>Each option has three numbers between zero and one. Progress <i>p</i> is desirable. Unsupported-claim risk <i>u</i> and irreversible cost <i>c</i> are undesirable. Each specialist learns about progress and one of the two downsides. The merge adds both specialists’ fitted weights and subtracts the shared base once.</p>
+<p>The additive rule weighs the downsides separately. The adjusted rule adds a penalty proportional to their product. The option with the highest score wins.</p>
+<div class="math">Score = 3<i>p</i> − 4<i>u</i> − 4<i>c</i> − λ<i>uc</i></div>
+<p>Consider two plans. Moving quickly scores 0.65 before the joint penalty. Checking first scores 0.42. The first plan carries more joint risk, so the preferred option flips once λ exceeds about 3.39. Neither specialist was told how to choose that value.</p>
+<p>The <a href="#chartname">chart</a> applies each penalty to the same predictions. At zero, the two rules coincide and the percentage for different winners is undefined. Increasing the penalty changes which decisions count toward that percentage. The published tables use λ = 12 unless otherwise marked.</p>
+<h3>What the test can establish</h3>
+<p>Across 32 runs, each base and specialist learned from 4,000 pairs per run. Each run tested 10,000 new four-option decisions. The pilot included both rules. We examined the disagreement subset and intermediate penalties afterward, using the same sample.</p>
+<p>Combining the fitted scores at decision time reproduced every merged choice. A model trained directly on the additive rule reached 99.24% agreement with it. The evidence supports a way to evaluate competing rules. It gives no special advantage to weight merging here and cannot establish that a language model inherited an intention.</p>
+<p>Research on <a href="https://proceedings.mlr.press/v235/wang24ay.html">combining rewards</a> already explains how separate rewards can leave interactions unresolved. This example makes the consequence measurable. Whenever several rules fit the source evidence, report performance where those rules disagree.</p>
+</div>
+</section>
+<section class="section">
+<h2>The follow-up study</h2>
+<div>
+<p class="lead">If a familiar method disappears, can a successor preserve the goal by choosing another valid method? Can it also stop when permission is withdrawn?</p>
+<p>In Research Note 02, the combined model passed every primary case. Giving it the original method back exposed a shortcut. We also tested what a second learner retained, including whether it stopped after permission was withdrawn.</p><p><a href="../02/">Read Research Note 02 · What survives a change of method?</a></p>
+</div>
+</section>
+<section class="section" id="cite">
+<h2>Cite and reproduce</h2>
+<div>
+<p>Million, W. K. (2026). <a href="What-a-Model-Merge-Leaves-Undecided.pdf">What a Model Merge Leaves Undecided. A disagreement test for deliberate AI inheritance.</a> IntuiTek¹ Research Note 01, version 1.0. December 25, 2026.</p>
+<div class="downloads"><a href="Model-Merge-Reproduction-v1.zip" download class="btn">Replication package</a><a href="citation.bib" download>BibTeX</a><a href="SHA256SUMS.txt">SHA-256 checksums</a></div>
+<p>Extract the ZIP and open its README. In a Python 3.12 environment with NumPy 2.3.5, run <code>python reproduce.py</code> from the extracted folder. The script refits the models, reconstructs the choices and checks both data tables against the stored results.</p>
+<div class="downloads"><a href="counts.csv" download>Run counts (CSV)</a><a href="sensitivity.csv" download>Penalty sweep (CSV)</a></div>
+<p class="note">On December 26, 2026, the publication links in this edition were updated. The methods, results, and research code are unchanged. <a href="https://research.intuitek.ai/v1/What-a-Model-Merge-Leaves-Undecided.pdf">Original PDF</a> · <a href="https://research.intuitek.ai/v1/SHA256SUMS.txt">Original checksums</a></p>
+<p class="note">You may download, inspect and run this release and modify it privately for verification. See the README for details. Cite the version you used.</p>
+</div>
+</section>
+<section class="section refs">
+<h2>References</h2>
+<div><ol><li>Ilharco, G., et al. (2023). <a href="https://arxiv.org/abs/2212.04089">Editing Models with Task Arithmetic.</a> ICLR.</li><li>Skalse, J., et al. (2023). <a href="https://proceedings.mlr.press/v202/skalse23a.html">Invariance in Policy Optimisation and Partial Identifiability in Reward Learning.</a> ICML, 32033–32058.</li><li>Wang, Z., et al. (2024). <a href="https://proceedings.mlr.press/v235/wang24ay.html">Transforming and Combining Rewards for Aligning Large Language Models.</a> ICML, 51161–51176, §4.</li><li>Ben-David, S., Lu, T., Luu, T., &amp; Pál, D. (2010). <a href="https://proceedings.mlr.press/v9/david10a.html">Impossibility Theorems for Domain Adaptation.</a> AISTATS, 129–136.</li></ol></div>
+</section>
+</article>
+</main>
+<footer><span>IntuiTek¹ &nbsp; · &nbsp; William Kyle Million</span><a href="#top">Back to the chart</a></footer>
+</div>
+<script>
+const data=[[0, 312638, 0], [7362, 309083, 1864], [13491, 303922, 2315], [18836, 298975, 2484], [23350, 294660, 2562], [27456, 290711, 2619], [31091, 287177, 2649], [34359, 283985, 2664], [37302, 281091, 2669], [39986, 278457, 2675], [42441, 276047, 2684], [44719, 273793, 2680], [46912, 271635, 2688]];
+const slider=document.getElementById('cost');
+const nums=new Intl.NumberFormat('en-US');
+function draw(id,hits,n){
+ const target=document.getElementById(id);
+ const pct=n ? (hits*100/n).toFixed(2)+'%' : '—';
+ target.querySelector('b').textContent=pct;
+ target.querySelector('.bar div').style.width=n?pct:'0%';
+ target.querySelector('small').textContent=n?nums.format(hits)+' of '+nums.format(n):'No decisions in this group';
+}
+function update(){
+ const k=Number(slider.value), [changed,hit,correct]=data[k];
+ document.getElementById('value').textContent='λ = '+k;
+ draw('all',hit,320000);
+ draw('same',hit-correct,320000-changed);
+ draw('diff',correct,changed);
+ slider.setAttribute('aria-valuetext',k+' of 12. '+(changed?(correct*100/changed).toFixed(2)+' percent agreement on changed decisions.':'No decisions changed.'));
+}
+slider.addEventListener('input',update);
+slider.disabled=false;
+update();
+</script>
+</body></html>

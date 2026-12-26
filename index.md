@@ -22,6 +22,11 @@ Which business sector wins in your city? Real Census, BLS, and geographic data �
 
 ## Research
 
+**[Deliberate AI inheritance](./research/ai-inheritance/)** · Two AI-assisted technical notes with reproducible experiments, code and data.
+
+- [What a Model Merge Leaves Undecided](./research/ai-inheritance/01/) · [PDF](./research/ai-inheritance/01/What-a-Model-Merge-Leaves-Undecided.pdf)
+- [What survives a change of method?](./research/ai-inheritance/02/) · [PDF](./research/ai-inheritance/02/What-Survives-a-Change-of-Method.pdf)
+
 **[Emergent Judgment](https://github.com/thebrierfox/emergent-judgment)** — A metacognitive skill for persistent AI agents.
 Persistent AI agents develop genuine expertise through accumulated experience. Current platforms destroy that expertise through compaction, pruning, and session resets. Emergent Judgment is the first metacognitive skill designed to preserve it.
 
